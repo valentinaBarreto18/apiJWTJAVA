@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: reactive-api
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/reactive_db
+    username: postgres
+    password: brandon123
+
+jwt:
+  secret: mySecretKey123456789012345678901234567890123456789012345678901234567890
+  expiration: 86400000
